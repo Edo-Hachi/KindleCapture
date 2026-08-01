@@ -1,0 +1,14 @@
+D:\AgyProject\ScrnCapter\src\ScrnCapter\bin\Release\net8.0-windows\ScrnCapter.exe
+D:\AgyProject\ScrnCapter\src\ScrnCapter\bin\Release\net8.0-windows\ScrnCapter.deps.json
+D:\AgyProject\ScrnCapter\src\ScrnCapter\bin\Release\net8.0-windows\ScrnCapter.runtimeconfig.json
+D:\AgyProject\ScrnCapter\src\ScrnCapter\bin\Release\net8.0-windows\ScrnCapter.dll
+D:\AgyProject\ScrnCapter\src\ScrnCapter\bin\Release\net8.0-windows\ScrnCapter.pdb
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.GeneratedMSBuildEditorConfig.editorconfig
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.AssemblyInfoInputs.cache
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.AssemblyInfo.cs
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.csproj.CoreCompileInputs.cache
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.dll
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\refint\ScrnCapter.dll
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.pdb
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ScrnCapter.genruntimeconfig.cache
+D:\AgyProject\ScrnCapter\src\ScrnCapter\obj\Release\net8.0-windows\ref\ScrnCapter.dll
